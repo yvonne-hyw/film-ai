@@ -1,3 +1,3 @@
 # film-ai
-AI tool for filmmaking 
-Democratize the creative process of filmmaking 
+AI tool for filmmaking
+Democratize the creative process and allow creativity to unfold easily with AI.
